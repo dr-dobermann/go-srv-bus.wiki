@@ -2,7 +2,7 @@
 
 ## Welcome to the go-srv-bus wiki!
 
-**srvbus** is a Service Server written on golang for project gobpm. Service Server should provide the mechanism to create, start and get results of independently controlled services needed for bpm tasks. 
+**srvbus** is a Service Server written on golang for project gobpm, but it could also be used by its own. Service Server should provide the mechanism to create, start and get results of independently controlled services needed for bpm tasks. 
 
 Services hosted on Service Server should cover all interaction needs of bpm including either Human interaction and machine-to-machine interactions.
 
