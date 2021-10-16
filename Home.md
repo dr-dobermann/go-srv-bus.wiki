@@ -1,6 +1,8 @@
-Welcome to the go-srv-bus wiki!
+# Service Server
 
-**srvbus** is a Service Server for project gobpm. Services could be added and deleted. After user runs the Server by method Run, it start infinite loop to run all services in state _SSCreated_ and _SSAwaitsResponse_. The service could set its own timeout between calls and the Server runs it according to this setting.
+## Welcome to the go-srv-bus wiki!
+
+**srvbus** is a Service Server written on golang for project gobpm. Services could be added and deleted. After user runs the Server by method Run, it start infinite loop to run all services in state _SSCreated_ and _SSAwaitsResponse_. The service could set its own timeout between calls and the Server runs it according to this setting.
 
 If the Service runs results user could ask the Server to return them. User could ask for results after finishing the Service or ask the Server to return intermediate results of the non-finished Service. 
 
@@ -18,6 +20,8 @@ In version 0.1 it only has 3 services:
 To support message services there is developed in-memory Message Server with minimal functionality. For now, to use message-oriented services the user should create the Message Server manually. It would automated in future versions.
 
 Now services support only "RunOnce" execution pattern.
+
+## Future version
 
 Future revision should present a new way of interaction with the Service Server. Instead of hardcoding the Services the Server will provide to register services in a run-time based on Service interface.
 
