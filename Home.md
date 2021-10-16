@@ -6,7 +6,7 @@
 
 Services hosted on Service Server should cover all interaction needs of bpm including either Human interaction and machine-to-machine interactions.
 
-##First prototype
+## First prototype
 
 First version should cover two main task of tested business process: getting messages from outside process and displaying the results of process execution.
 
