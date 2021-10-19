@@ -1,6 +1,6 @@
 # Service Server
 
-## Welcome to the go-srv-bus wiki!
+## Welcome to the srvbus wiki!
 
 **srvbus** is a Service Server written on golang for project gobpm, but it could also be used by its own.
 
